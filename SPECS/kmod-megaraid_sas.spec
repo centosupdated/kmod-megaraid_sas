@@ -1,6 +1,6 @@
 %global pkg megaraid_sas
 
-%global kernel_version_min 4.18.0-310.el8
+%global kernel_version_min 4.18.0-326.el8
 
 # To pick a specific kernel use `--define "kernel_version 4.18.0-315.el8"`
 # Otherwise the latest installed kernel-devel version later than
@@ -27,7 +27,7 @@
 
 Name:             kmod-%{pkg}
 Version:          4.18.0
-Release:          310%{?dist}
+Release:          326%{?dist}
 Summary:          Broadcom MegaRAID SAS (%{pkg}) driver
 
 License:          GPLv2
@@ -120,5 +120,8 @@ find %{buildroot}/lib/modules -type f -name \*.ko -exec chmod u+x \{\} \+
 
 
 %changelog
+* Thu Jul 29 2021 Peter Georg <peter.georg@physik.uni-regensburg.de> - 4.18.0-326
+- Update to 4.18.0-326.el8
+
 * Fri Jul 23 2021 Peter Georg <peter.georg@physik.uni-regensburg.de> - 4.18-310
 - Initial version
