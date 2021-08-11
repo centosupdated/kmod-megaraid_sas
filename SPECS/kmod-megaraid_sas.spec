@@ -29,7 +29,7 @@
 
 Name:             kmod-%{pkg}
 Version:          4.18.0
-Release:          305%{?dist}
+Release:          305.12.1%{?dist}
 Summary:          Broadcom MegaRAID SAS (%{pkg}) driver
 
 License:          GPLv2
@@ -178,5 +178,8 @@ fi
 
 
 %changelog
+* Wed Aug 11 2021 Peter Georg <peter.georg@physik.uni-regensburg.de> - 4.18.0-305.12.1
+- Rebuild for 4.18.0-305.12.1.el8_4
+
 * Wed Aug 11 2021 Peter Georg <peter.georg@physik.uni-regensburg.de> - 4.18.0-305
 - Initial version
