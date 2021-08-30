@@ -2,7 +2,7 @@
 
 %global driver_version 4.18.0-326.el8
 
-%global kernel_version 4.18.0-331.el8
+%global kernel_version 4.18.0-338.el8
 
 %global _use_internal_dependency_generator 0
 %global __find_requires %{nil}
@@ -21,7 +21,7 @@
 
 Name:             kmod-%{pkg}
 Version:          4.18.0
-Release:          331%{?dist}
+Release:          338%{?dist}
 Summary:          Broadcom MegaRAID SAS (%{pkg}) driver
 
 License:          GPLv2
@@ -165,6 +165,12 @@ fi
 
 
 %changelog
+* Mon Aug 30 2021 Peter Georg <peter.georg@physik.uni-regensburg.de> - 4.18.0-338
+- Set specific kernel version to use
+- Rename kernel_version_min to driver_version
+- Add Provides kernel-modules
+- Rebuild for 4.18.0-338.el8
+
 * Thu Aug 19 2021 Peter Georg <peter.georg@physik.uni-regensburg.de> - 4.18.0-331
 - Rebuild for 4.18.0-331.el8
 
