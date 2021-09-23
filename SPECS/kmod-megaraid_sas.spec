@@ -2,7 +2,7 @@
 
 %global driver_version 5.14.0-1.el9
 
-%global kernel_version 5.14.0-3.el9
+%global kernel_version 5.14.0-4.el9
 
 %global _use_internal_dependency_generator 0
 %global __find_requires %{nil}
@@ -21,7 +21,7 @@
 
 Name:             kmod-%{pkg}
 Version:          5.14.0
-Release:          3%{?dist}
+Release:          4%{?dist}
 Summary:          Broadcom MegaRAID SAS (%{pkg}) driver
 
 License:          GPLv2
@@ -165,6 +165,9 @@ fi
 
 
 %changelog
+* Thu Sep 23 2021 Peter Georg <peter.georg@physik.uni-regensburg.de> - 5.14.0-4
+- Rebuild for 5.14.0-4.el9
+
 * Sun Sep 19 2021 Peter Georg <peter.georg@physik.uni-regensburg.de> - 5.14.0-3
 - Rebuild for 5.14.0-3.el9
 
