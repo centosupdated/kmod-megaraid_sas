@@ -20,8 +20,8 @@
 
 
 Name:             kmod-%{pkg}
-Version:          4.18.0
-Release:          350%{?dist}
+Version:          4.18.0~310
+Release:          1%{?dist}
 Summary:          Broadcom MegaRAID SAS (%{pkg}) driver
 
 License:          GPLv2
@@ -147,6 +147,9 @@ fi
 
 
 %changelog
+* Wed Oct 27 2021 Peter Georg <peter.georg@physik.uni-regensburg.de> - 4.18.0~310-1
+- Add driver release number to version
+
 * Wed Oct 27 2021 Peter Georg <peter.georg@physik.uni-regensburg.de> - 4.18.0-350
 - Use release number independent of kernel
 - Build 4.18.0-310.el8 for 4.18.0-315.el8
