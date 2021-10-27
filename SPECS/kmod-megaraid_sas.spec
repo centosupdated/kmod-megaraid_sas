@@ -20,7 +20,7 @@
 
 
 Name:             kmod-%{pkg}
-Version:          4.18.0~310
+Version:          4.18.0.310
 Release:          1%{?dist}
 Summary:          Broadcom MegaRAID SAS (%{pkg}) driver
 
@@ -147,7 +147,7 @@ fi
 
 
 %changelog
-* Wed Oct 27 2021 Peter Georg <peter.georg@physik.uni-regensburg.de> - 4.18.0~310-1
+* Wed Oct 27 2021 Peter Georg <peter.georg@physik.uni-regensburg.de> - 4.18.0.310-1
 - Add driver release number to version
 
 * Wed Oct 27 2021 Peter Georg <peter.georg@physik.uni-regensburg.de> - 4.18.0-350
