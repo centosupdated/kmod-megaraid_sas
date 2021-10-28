@@ -1,8 +1,8 @@
 %global pkg megaraid_sas
 
-%global driver_version 4.18.0-326.el8
+%global driver_version 4.18.0-348.el8
 
-%global kernel_version 4.18.0-338.el8
+%global kernel_version 4.18.0-348.el8
 
 %global _use_internal_dependency_generator 0
 %global __find_requires /usr/lib/rpm/redhat/find-requires
@@ -20,8 +20,8 @@
 
 
 Name:             kmod-%{pkg}
-Version:          4.18.0.326
-Release:          2%{?dist}
+Version:          4.18.0.348
+Release:          1%{?dist}
 Summary:          Broadcom MegaRAID SAS (%{pkg}) driver
 
 License:          GPLv2
@@ -147,6 +147,9 @@ fi
 
 
 %changelog
+* Thu Oct 28 2021 Peter Georg <peter.georg@physik.uni-regensburg.de> - 4.18.0.348-1
+- Update to 4.18.0-348.el8
+
 * Thu Oct 28 2021 Peter Georg <peter.georg@physik.uni-regensburg.de> - 4.18.0.326-2
 - Rebuild for 4.18.0-338.el8
 
