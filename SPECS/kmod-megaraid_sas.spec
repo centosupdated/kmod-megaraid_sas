@@ -2,7 +2,7 @@
 
 %global driver_version 5.14.0-27.el9
 
-%global kernel_version 5.14.0-38.el9
+%global kernel_version 5.14.0-39.el9
 
 %global debug_package %{nil}
 
@@ -143,8 +143,9 @@ fi
 
 
 %changelog
-* Fri Dec 24 2021 Kmods SIG <sig-kmods@centosproject.org> - 5.14.0.27-5
-- Rebuild for 5.14.0-38.el9
+* Sat Dec 25 2021 Kmods SIG <sig-kmods@centosproject.org> - 5.14.0.27-5
+- Rebuild for 5.14.0-39.el9
+- Skip unreleased kernel -38
 
 * Thu Dec 23 2021 Kmods SIG <sig-kmods@centosproject.org> - 5.14.0.27-4
 - Rebuild for 5.14.0-37.el9
