@@ -1,8 +1,8 @@
 %global pkg megaraid_sas
 
-%global driver_version 4.18.0-348.el8
+%global driver_version 4.18.0-358.el8
 
-%global kernel_version 4.18.0-348.el8
+%global kernel_version 4.18.0-358.el8
 
 %global _use_internal_dependency_generator 0
 %global __find_requires /usr/lib/rpm/redhat/find-requires
@@ -20,7 +20,7 @@
 
 
 Name:             kmod-%{pkg}
-Version:          4.18.0.348
+Version:          4.18.0.358
 Release:          1%{?dist}
 Summary:          Broadcom MegaRAID SAS (%{pkg}) driver
 
@@ -147,6 +147,9 @@ fi
 
 
 %changelog
+* Fri Jan 07 2022 Kmods SIG <sig-kmods@centosproject.org> - 4.18.0.358-1
+- Update to 4.18.0-358.el8
+
 * Thu Oct 28 2021 Peter Georg <peter.georg@physik.uni-regensburg.de> - 4.18.0.348-1
 - Update to 4.18.0-348.el8
 
