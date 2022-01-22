@@ -24,7 +24,7 @@ Version:          4.18.0.358
 Release:          1%{?dist}
 Summary:          Broadcom MegaRAID SAS (%{pkg}) driver
 
-License:          GPLv2
+License:          GPLv2 and GPLv2+
 URL:              https://www.kernel.org/
 
 Source0:          %{pkg}-%{driver_version}.tar.xz
