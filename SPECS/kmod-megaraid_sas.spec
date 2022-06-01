@@ -1,8 +1,8 @@
 %global pkg megaraid_sas
 
-%global driver_version 5.14.0-57.el9
+%global driver_version 5.14.0-99.el9
 
-%global kernel_version 5.14.0-96.el9
+%global kernel_version 5.14.0-101.el9
 
 %global debug_package %{nil}
 
@@ -16,8 +16,8 @@
 
 
 Name:             kmod-%{pkg}
-Version:          5.14.0.57
-Release:          15%{?dist}
+Version:          5.14.0.99
+Release:          1%{?dist}
 Summary:          Broadcom MegaRAID SAS (%{pkg}) driver
 
 License:          GPLv2 and GPLv2+
@@ -148,6 +148,9 @@ fi
 
 
 %changelog
+* Wed Jun 01 2022 Kmods SIG <sig-kmods@centosproject.org> - 5.14.0.99-1
+- Update to 5.14.0-99.el9
+
 * Fri May 27 2022 Kmods SIG <sig-kmods@centosproject.org> - 5.14.0.57-15
 - Rebuild for 5.14.0-96.el9
 
